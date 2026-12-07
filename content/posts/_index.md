@@ -1,4 +1,4 @@
 ---
 title: "文章"
-description: "按时间记录学习、技术和项目思考。"
+description: "个人心得、体会和回顾"
 ---

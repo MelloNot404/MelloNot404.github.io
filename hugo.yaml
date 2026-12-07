@@ -1,4 +1,4 @@
-baseURL: "https://example.com/"
+baseURL: "https://mellonot404.github.io/"
 title: "Mello's Blog"
 locale: "zh-cn"
 defaultContentLanguage: "zh-cn"
@@ -47,16 +47,7 @@ markup:
 params:
   env: production
   title: "Mello's Blog"
-  description: "记录考研、技术学习、AI 与通信方向探索"
-  keywords:
-    - 考研
-    - 信号与系统
-    - 数学
-    - 英语
-    - AI
-    - 通信
-    - 边缘部署
-    - 编程项目
+  description: "不定期记录个人心得、体会和回顾"
   author: "Mello"
   DateFormat: "2006-01-02"
   defaultTheme: light
@@ -79,7 +70,7 @@ params:
 
   homeInfoParams:
     Title: "Mello's Blog"
-    Content: "记录考研、技术学习、AI 与通信方向探索。这里会持续整理信号与系统、数学、英语、AI、通信、边缘部署和编程项目的学习记录。"
+    Content: "不定期记录一些个人心得、体会和回顾。"
 
 menu:
   main:
